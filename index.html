@@ -288,6 +288,64 @@ footer{
 /* renault col head */
 .rnt-col-head{font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--lt-mute);padding-bottom:.5rem;border-bottom:1px solid var(--lt-rule);margin-bottom:.75rem;margin-top:0}
 
+
+@media (max-width: 768px) {
+  nav{padding:0 1.25rem;height:52px}
+  .nav-links{display:none}
+  .nav-name{font-size:.85rem}
+
+  .hero{padding:80px 1.25rem 60px}
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-right{display:none}
+  .hero h1{font-size:2.8rem}
+  .hero-stats{gap:1.5rem}
+  .kpi-num{font-size:2rem}
+
+  section{padding:50px 1.25rem}
+
+  .pe-grid{grid-template-columns:1fr;border-radius:8px}
+  .pe-col{border-right:none;border-bottom:1px solid var(--lt-rule);padding:1.5rem}
+  .pe-col:last-child{border-bottom:none}
+
+  .mission-card{border-radius:8px}
+  .mission-head{padding:1.25rem;flex-wrap:wrap;gap:1rem}
+  .mission-head > div:last-child{width:100%;text-align:left !important}
+
+  .mission-body{grid-template-columns:1fr !important;gap:1.5rem;padding:1.25rem}
+  .mission-body > div:last-child{order:-1}
+
+  .point-fort-box{padding:1rem}
+  .point-fort-box p{font-size:.8rem}
+
+  .aside-pills{flex-wrap:wrap}
+
+  .mission-body > div:first-child .rnt-col-head,
+  .mission-body > div:first-child ul{display:none}
+  .mission-body > div:first-child::after{
+    content:"Voir les détails sur desktop";
+    display:block;font-size:.75rem;
+    color:var(--lt-mute);font-style:italic;
+    padding:.5rem 0
+  }
+
+  .skills-layout{grid-template-columns:1fr;gap:1.5rem}
+  .skills-grid{grid-template-columns:1fr}
+  .sk-cat:nth-child(even){border-right:none}
+  .sk-cat:nth-last-child(-n+2){border-bottom:1px solid var(--lt-rule)}
+  .sk-cat:last-child{border-bottom:none}
+
+  .bilan-cols{grid-template-columns:1fr}
+  .bilan-col{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);padding:1.5rem}
+  .bilan-col:last-child{border-bottom:none}
+
+  .htl-timeline{padding-left:1.5rem}
+
+  footer{flex-direction:column;gap:.5rem;text-align:center;padding:1.5rem}
+
+  .sec-h{font-size:1.8rem}
+  .s-sub-pe,.sec-sub{max-width:100%}
+}
+
 /* ══ REVEAL ══ */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
 .rv.in{opacity:1;transform:none}
